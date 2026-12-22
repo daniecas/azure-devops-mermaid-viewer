@@ -1,3 +1,12 @@
+
+#
+
+DHA 4+,Spurs,Analitik forever two litlle my,Smart IQ,two aktifitas secnificant teori and praktek
+
+alat untuk kasih sayang terhadap anak yang jauh dari orang tua,untuk kehidupan sehari-hari,serta masa depan nya& keluarga nya(Gibra,vita&dioh)
+
+main
+
 # Azure DevOps Extension: Mermaid Viewer
 
 ## Overview
